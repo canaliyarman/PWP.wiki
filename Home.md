@@ -6,7 +6,7 @@
 
 
 
-# 3. Api Uses
+# 3. API Uses
 
 
 
