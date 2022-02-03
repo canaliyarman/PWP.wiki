@@ -60,7 +60,17 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+
+1)Users will be able to upload, download and view images of their own. These functionalities will only be available to the users if they have an account and are authenticated to the API. 
+
+2)Users will only be able to access their own image gallery, like a personal photo book, every user will have their own endpoint which they can only access when logged in.
+
+3)Image data will not be stored in the database or on the local server, instead it’ll be stored in AWS S3 cloud service. Each user will have a directory dedicated to their posts on S3, all uploading and fetching will be done over the posts bucket.
+
+4)For every new user the S3 bucket will be updated to contain the user directory.
+
+5)In the future post sharing through the API could be implemented. Posts can be shared with a specific user for them to only view.
+
 
 ---
 
@@ -89,7 +99,12 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+
+The API allows authenticated users to basically upload and view images that they have permission to. Users can add descriptions to their images or manage and delete the uploaded images. It will work as a private photo gallery for the user. 
+
+The main concept behind the application is that everyone has some pictures they don’t want to share publicly, but want to keep in their own personal memory lane. For constant change of devices, or devices being prone to viruses, malware etc, this API will work as their private photo gallery where users could upload their private pictures and keep them there safely, without the fear of the picture memories being lost. 
+
+
 
 ---
 
@@ -107,7 +122,19 @@ Describe at least two clients or services that could use your Web API. You must 
 
 ---
 
-:pencil2: *Write your text here*
+
+The purpose of the service is to enable the storage and viewing of private images.
+
+Users can: 
+1)Create an account and sign in: When creating an account, the system will check if the username, email and password are valid, and if the entered password and its confirmation are identical. 
+2)Upload their images: The system will have some restrictions with file formats and sizes of uploaded images.
+3)View their own images: The images will be displayed on the frontpage. The user may be able to choose how the images are sorted. 
+4)View single images in full screen: (While viewing in full screen, some descriptions are shown to the user; Date and location (extracted from image’s metadata), user’s own comment or description.)
+5)Download their images to the device.
+
+Admins can:
+1)View galleries of every user and delete images or accounts.
+
 
 
 
@@ -129,7 +156,14 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+
+Both Flickr API and Cloudinary API allow similar base features as our API but they include more advanced extra features. Both allow the following:
+-Uploading Images
+-Removing Images
+-Support REST API calls
+
+More advanced extra features include generating image archives or as Flickr calls them ‘galleries’ and Cloudinary allows the creation of slideshows from selected images.
+
 
 ---
 
