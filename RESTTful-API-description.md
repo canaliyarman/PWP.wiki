@@ -176,8 +176,8 @@ More advanced extra features include generating image archives or as Flickr call
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Research|Can Yarman|2h| 
+|Research|Hasan Sarwar|2h| 
+|Research|Iikka Heikkilä|2h| 
+|Research|Jere Kinnunen|2h| 
 |||| 
