@@ -127,9 +127,13 @@ The purpose of the service is to enable the storage and viewing of private image
 
 Users can: 
 1)Create an account and sign in: When creating an account, the system will check if the username, email and password are valid, and if the entered password and its confirmation are identical. 
-2)Upload their images: The system will have some restrictions with file formats and sizes of uploaded images.
+
+2)Upload their images: The system will have some restrictions with file formats and sizes of uploaded images
+
 3)View their own images: The images will be displayed on the frontpage. The user may be able to choose how the images are sorted. 
+
 4)View single images in full screen: (While viewing in full screen, some descriptions are shown to the user; Date and location (extracted from image’s metadata), user’s own comment or description.)
+
 5)Download their images to the device.
 
 Admins can:
