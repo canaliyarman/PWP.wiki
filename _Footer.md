@@ -2,7 +2,6 @@
 |--------------------------------------|--|
 | Group Number                         |  |  
 | Personal Picture Gallery             |  |
-|                                      |  |
 | Can Ali Yarman                       |  |
 | Jere Kinnunen                        |  |
 | Hasan Sarwar                         |  |
