@@ -126,6 +126,7 @@ Describe at least two clients or services that could use your Web API. You must 
 The purpose of the service is to enable the storage and viewing of private images.
 
 Users can: 
+
 1)Create an account and sign in: When creating an account, the system will check if the username, email and password are valid, and if the entered password and its confirmation are identical. 
 
 2)Upload their images: The system will have some restrictions with file formats and sizes of uploaded images
