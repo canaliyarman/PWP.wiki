@@ -77,14 +77,23 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
-
+User database
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|Id|Int|Not null||Unique|Primary key| 
+|Name|String|Not null|User name||| 
+|Password|String|Not null|Encrypted password||| 
+
+Post database
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|Id|Int|Not null||Unique|Primary key| 
+|Name|String|Not null|||| 
+|User name|String|Not null||||
+|Post tag|String|||||
+|s3 key|String|Not null|||| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
