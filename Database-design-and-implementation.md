@@ -81,19 +81,19 @@ User database
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|Id|Int|Not null||Unique|Primary key| 
-|Name|String|Not null|User name||| 
+|Id|Int|Not null|Auto incremented|Unique|Primary key| 
+|Name|Text|Not null|User name|Unique|| 
 |Password|String|Not null|Encrypted password||| 
 
 Post database
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|Id|Int|Not null||Unique|Primary key| 
-|Name|String|Not null|||| 
-|User id|Int|Not null||||
-|Post tag|String|||||
-|s3 key|String|Not null||||
+|Id|Int|Not null|Auto incremented|Unique|Primary key| 
+|Name|Text|Not null|The name of the file user uploaded||| 
+|User name|Text|Not null||||
+|Post tag|Text|||||
+|s3 key|Text|Not null||||
 |Date|String|Not null|Time stamp of image|||
 |Location|List||Country, city, neighborhood||| 
 
