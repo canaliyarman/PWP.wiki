@@ -91,9 +91,12 @@ Post database
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |Id|Int|Not null||Unique|Primary key| 
 |Name|String|Not null|||| 
-|User name|String|Not null||||
+|User id|Int|Not null||||
 |Post tag|String|||||
-|s3 key|String|Not null|||| 
+|s3 key|String|Not null||||
+|Date|String|Not null|Time stamp of image|||
+|Location|List||Country, city, neighborhood||| 
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
