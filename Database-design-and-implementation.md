@@ -92,10 +92,10 @@ Post database
 |Id|Int|Not null|Auto incremented|Unique|Primary key| 
 |Name|Text|Not null|The name of the file user uploaded||| 
 |User name|Text|Not null||||
-|Post tag|Text|||||
-|s3 key|Text|Not null||||
-|Date|String|Not null|Time stamp of image|||
-|Location|List||Country, city, neighborhood||| 
+|Post tag|Text||The tag user set. Can be used to search specific posts|||
+|S3 key|Text|Not null|The location of the file in the S3 Bucket|Unique||
+|Date|Text|Not null|Time stamp of image|||
+|Location|Text||Country, city, neighborhood||| 
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
