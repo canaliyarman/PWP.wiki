@@ -90,8 +90,8 @@ Post database
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |Id|Int|Not null|Auto incremented|Unique|Primary key| 
-|Name|Text|Not null|The name of the file user uploaded||Foreign key| 
-|User name|Text|Not null||||
+|Name|Text|Not null|The name of the file user uploaded||| 
+|User name|Text|Not null|||Foreign key|
 |Post tag|Text||The tag user set. Can be used to search specific posts|||
 |S3 key|Text|Not null|The location of the file in the S3 Bucket|Unique||
 |Date|Text|Not null|Time stamp of image|||
