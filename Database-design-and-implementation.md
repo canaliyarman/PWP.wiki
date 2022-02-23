@@ -90,14 +90,14 @@ User table stores the required information about users, including name, encrypte
 
 Posts table:
 
-Posts table stores information regarding every post in the application however not the images themselves instead it stores metadata regarding the posts. Images are stored in the amazon S3 cloud and the S3 Key field in the database is the location of the file in the cloud. Post tag is the tag user passed through the API, it can be any text at this point however in the future Google Vision AI API will be used to classify images and the system will tag it itself. Location is the location where the picture was taken, this information will be extracted from the image file itself. User name field is the owner of the post, since a user has to be authorized in order to upload a post this field will never be empty and is the common field between the users table.
+Posts table stores information regarding every post in the application however not the images themselves instead it stores metadata regarding the posts. Images are stored in the amazon S3 cloud and the S3 Key field in the database is the location of the file in the cloud. Post tag is the tag user passed through the API, it can be any text at this point however in the future Google Vision AI API will be used to classify images and the system will tag it itself. Location is the location where the picture was taken, this information will be extracted from the image file itself. User id field is related to the owner of the post.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |Id|Int|Not null|Auto incremented|Unique|Primary key| 
 |file name|Text|Not null|The name of the file user uploaded||| 
-|User id|Text|Not null|||Foreign key - user.id|
+|User id|Int|Not null|||Foreign key - user.id|
 |Post tag|String||The tag user set. Can be used to search specific posts|||
 |S3 key|Text|Not null|The location of the file in the S3 Bucket|Unique||
 |Date|Text|Not null|Time stamp of image|||
