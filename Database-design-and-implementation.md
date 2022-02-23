@@ -77,7 +77,10 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-User database
+Users table:
+
+User table stores the required information about users, including name, encrypted password and the auto incremented user_id. User names cannot be duplicates so every user has to have a unique name. Whenever a user wants to upload, download or view posts they have to pass their credentials to the API to get authorized. Without the authorization users cannot use these functionalities.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
@@ -85,7 +88,8 @@ User database
 |User name|Text|Not null||Unique|Foreign key| 
 |Password|String|Not null|Encrypted password||| 
 
-Post database
+Posts table:
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
