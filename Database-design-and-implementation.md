@@ -107,6 +107,8 @@ Posts table stores information regarding every post in the application however n
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 ![dbdesign](https://user-images.githubusercontent.com/44393530/155348552-2f8fcc69-65fb-4458-92f1-0dac81b0cd84.PNG)
+![S3db](https://user-images.githubusercontent.com/44393530/155353739-39b6848b-1ba7-4d15-a853-5e8794d9e173.PNG)
+
 
 ---
 
