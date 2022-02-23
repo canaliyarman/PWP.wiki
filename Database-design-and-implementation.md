@@ -79,7 +79,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 Users table:
 
-User table stores the required information about users, including name, encrypted password and the auto incremented user_id. User names cannot be duplicates so every user has to have a unique name. Whenever a user wants to upload, download or view posts they have to pass their credentials to the API to get authorized. Without the authorization users cannot use these functionalities.
+User table stores the required information about users, including name, encrypted password and the auto incremented user_id. Whenever a user wants to upload, download or view posts they have to pass their credentials to the API to get authorized. Without the authorization users cannot use these functionalities.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -89,6 +89,8 @@ User table stores the required information about users, including name, encrypte
 |Password|String|Not null|Encrypted password||| 
 
 Posts table:
+
+Posts table stores information regarding every post in the application however not the images themselves instead it stores metadata regarding the posts. Images are stored in the amazon S3 cloud and the S3 Key field in the database is the location of the file in the cloud. Post tag is the tag user passed through the API, it can be any text at this point however in the future Google Vision AI API will be used to classify images and the system will tag it itself. Location is the location where the picture was taken, this information will be extracted from the image file itself. User name field is the owner of the post, since a user has to be authorized in order to upload a post this field will never be empty and is the common field between the users table.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
