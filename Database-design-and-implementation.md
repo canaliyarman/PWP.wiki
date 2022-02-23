@@ -100,7 +100,7 @@ Posts table stores information regarding every post in the application however n
 |User id|Int|Not null|||Foreign key - user.id|
 |Post tag|String||The tag user set. Can be used to search specific posts|||
 |S3 key|Text|Not null|The location of the file in the S3 Bucket|Unique||
-|Date|Text|Not null|Time stamp of when the image is taken uploaded, depending on whether the file contains exif data|||
+|Date|Text|Not null|Time stamp of when the image is taken/uploaded, depending on whether the file contains exif data|||
 |Location|Text||Where the image is taken; country, city, neighborhood|||
 |Description|Text||Description that user can add to the post||| 
 
