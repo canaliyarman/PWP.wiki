@@ -85,7 +85,7 @@ User table stores the required information about users, including name, encrypte
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |Id|Int|Not null|Auto incremented|Unique|Primary key| 
-|User name|Text|Not null||Unique|| 
+|User name|Text|Not null|||| 
 |Password|String|Not null|Encrypted password||| 
 
 Posts table:
