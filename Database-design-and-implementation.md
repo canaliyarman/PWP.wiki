@@ -85,7 +85,7 @@ User table stores the required information about users, including name, encrypte
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |Id|Int|Not null|Auto incremented|Unique|Primary key| 
-|User name|Text|Not null||Unique|Foreign key| 
+|User name|Text|Not null||Unique|| 
 |Password|String|Not null|Encrypted password||| 
 
 Posts table:
@@ -96,12 +96,13 @@ Posts table stores information regarding every post in the application however n
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |Id|Int|Not null|Auto incremented|Unique|Primary key| 
-|Name|Text|Not null|The name of the file user uploaded||| 
-|User name|Text|Not null|||Foreign key|
-|Post tag|Text||The tag user set. Can be used to search specific posts|||
+|file name|Text|Not null|The name of the file user uploaded||| 
+|User id|Text|Not null|||Foreign key - user.id|
+|Post tag|String||The tag user set. Can be used to search specific posts|||
 |S3 key|Text|Not null|The location of the file in the S3 Bucket|Unique||
 |Date|Text|Not null|Time stamp of image|||
-|Location|Text||Country, city, neighborhood||| 
+|Location|Text||Country, city, neighborhood|||
+|Description|Text||Description that user can add to the post||| 
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
